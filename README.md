@@ -20,6 +20,7 @@ QA · API · SQL · Linux · AI-агенты
 | [qa-manual-case-study](https://github.com/RizatdinAli/qa-manual-case-study) | Учебный проект по ручному тестированию SauceDemo: тест-план, чек-лист, тест-кейсы, 4 баг-репорта с evidence |
 | [api-qa-portfolio](https://github.com/RizatdinAli/api-qa-portfolio) | Postman/Newman-коллекция для Restful Booker: CRUD, негативные проверки, 25 assertions, CI на GitHub Actions |
 | [ai-qa-playbook](https://github.com/RizatdinAli/ai-qa-playbook) | Практики AI в QA: промпты, чек-лист проверки ответов, правила изоляции агентов, пример skillset и валидатор баг-репортов |
+| [master-na-chas](https://github.com/RizatdinAli/master-na-chas) | Учебное мобильное приложение «Мастер на час» на Flutter + Firebase: роли клиента, мастера и администратора, заказы, чат, карта, правила Firestore и unit-тесты |
 
 ## Технологии
 
@@ -34,6 +35,8 @@ QA · API · SQL · Linux · AI-агенты
 
 **AI:** AI-агенты, LLM, MCP (Model Context Protocol), собственные skillsets,
 изоляция агентов в отдельных песочницах
+
+**Мобильная разработка:** Flutter, Dart, Firebase Authentication, Cloud Firestore, Provider
 
 ## Сейчас
 
